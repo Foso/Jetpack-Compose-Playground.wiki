@@ -38,3 +38,5 @@ fun VerticalScrollerExample() {
     }
 }
 ```
+
+Note that a VerticalScroller can only contain a single child element so if you need multiple things to be scrollable, you need to wrap that content into a layout as shown above.
