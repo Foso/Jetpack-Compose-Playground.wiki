@@ -4,6 +4,16 @@ When an app has layout content that might be longer than the height of the devic
 https://github.com/Foso/Jetpack-Compose-Playground/blob/master/compose/src/main/java/de/jensklingenberg/jetpackcomposeplayground/samples/layout/ScrollerExample.kt
 
 ```kotlin
+/**
+ * A container that composes all of its contents and lays it out, fitting the width of the child.
+ * If the child's height is less than the [Constraints.maxHeight], the child's height is used,
+ * or the [Constraints.maxHeight] otherwise. If the contents don't fit the height, the drag gesture
+ * allows scrolling its content vertically. The contents of the VerticalScroller are clipped to
+ * the VerticalScroller's bounds.
+ */
+```
+
+```kotlin
 @Composable
         /**
          * @see wiki [https://github.com/Foso/Jetpack-Compose-Playground/wiki/VerticalScroller]
