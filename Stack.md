@@ -4,6 +4,24 @@
 </p>
 
 ```kotlin
+/**
+ * A widget that positions its children relative to its edges.
+ * The component is useful for drawing children that overlap. The children will always be
+ * drawn in the order they are specified in the body of the [Stack].
+ *
+ * [Stack] children can be:
+ * - [StackChildren.aligned], which are aligned in the box of the [Stack]. These are also the
+ * children that define the size of the [Stack] box: this will be the maximum between the
+ * minimum constraints and the size of the largest child.
+ * - [StackChildren.positioned], which are positioned in the box defined as above, according to
+ * their specified insets. When the positioning of these is ambiguous in one direction (the
+ * component has [null] left and right or top and bottom insets), the positioning in this direction
+ * will be resolved according to the [Stack]'s defaultAlignment argument.
+```
+
+
+
+```kotlin
 
 @Composable
         /**
