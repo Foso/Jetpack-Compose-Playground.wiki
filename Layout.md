@@ -3,5 +3,5 @@
 * Flex
 * [VerticalScroller](https://github.com/Foso/Jetpack-Compose-Playground/wiki/VerticalScroller)
 * Column
-* Row
+* [Row](https://github.com/Foso/Jetpack-Compose-Playground/wiki/Row)
 * Container
