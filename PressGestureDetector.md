@@ -1,3 +1,5 @@
+You can use a PressGestureDetector to detect when a compose element gets pressed and released.
+
 <p align="left">
   <img src ="https://github.com/Foso/Jetpack-Compose-Playground/blob/master/docs/screenshots/PressGesturePressed.png" height=500 />
 <img src ="https://github.com/Foso/Jetpack-Compose-Playground/blob/master/docs/screenshots/PressGestureReleased.png" height=500 />
