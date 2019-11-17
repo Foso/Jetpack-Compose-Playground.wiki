@@ -14,7 +14,7 @@ fun HelloWorld() {
 
  * Use a Compose function as a view in your android app
 
-To usethe HelloWorld() function in your App you have to use the setContent() extension function inside a onCreate() in an Activity.
+To use the HelloWorld() function in your App you have to use the setContent() extension function inside a onCreate() in an Activity.
 
 
 ```kotlin
