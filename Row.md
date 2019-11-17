@@ -9,11 +9,9 @@
          * @see wiki [https://github.com/Foso/Jetpack-Compose-Playground/wiki/Row]
          */
 fun RowDemo() {
-    CraneWrapper {
         MaterialTheme {
             RowExample()
         }
-    }
 }
 
 @Composable
