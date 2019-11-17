@@ -1,9 +1,7 @@
 # VerticalScroller
 When an app has layout content that might be longer than the height of the device and that content should be vertically scrollable, then we need to use a VerticalScroller.
 
-<video width="320" height="240" controls>
-  <source src="https://raw.githubusercontent.com/Foso/Jetpack-Compose-Playground/master/docs/screenshots/VerticalScroller.webm" type="video/mp4">
-</video>
+https://raw.githubusercontent.com/Foso/Jetpack-Compose-Playground/master/docs/screenshots/VerticalScroller.webm
 
 ```kotlin
 /**
