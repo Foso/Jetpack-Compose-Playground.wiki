@@ -1,3 +1,7 @@
+<p align="left">
+  <img src ="https://github.com/Foso/Jetpack-Compose-Playground/blob/master/docs/screenshots/DraggableDemo.png" height=500 />
+</p>
+
 ```kotlin
 @Composable
 fun DraggableDemo(){
