@@ -9,11 +9,9 @@
          * @see wiki [https://github.com/Foso/Jetpack-Compose-Playground/wiki/Column]
          */
 fun ColumnDemo() {
-    CraneWrapper {
         MaterialTheme {
             ColumnExample()
         }
-    }
 }
 
 @Composable
