@@ -1,4 +1,3 @@
-# Column
 <p align="left">
   <img src ="https://github.com/Foso/Jetpack-Compose-Playground/blob/master/docs/screenshots/ColumnExample.png" height=500 />
 </p>
