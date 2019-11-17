@@ -1,3 +1,8 @@
+<p align="left">
+  <img src ="https://github.com/Foso/Jetpack-Compose-Playground/blob/master/docs/screenshots/PressGesturePressed.png" height=500 />
+<img src ="https://github.com/Foso/Jetpack-Compose-Playground/blob/master/docs/screenshots/PressGestureReleased.png" height=500 />
+</p>
+
 ```kotlin
 @Composable
 fun PressGestureDetectorDemo() {
