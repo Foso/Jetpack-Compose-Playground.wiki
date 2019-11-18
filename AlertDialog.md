@@ -17,8 +17,6 @@ fun AlertDialogSample() {
             if (openDialog.value) {
                 AlertDialog(
                     onCloseRequest = {
-                        // In this example we allow the dialog to be closed by other actions
-                        // such as taping outside or pressing the back button.
                         openDialog.value = false
                     },
                     title = {
