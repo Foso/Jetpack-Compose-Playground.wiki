@@ -1,5 +1,5 @@
 <p align="left">
-  <img src ="https://github.com/Foso/Jetpack-Compose-Playground/blob/master/docs/screenshots/SwitchDemo.png" height=500 />
+  <img src ="https://github.com/Foso/Jetpack-Compose-Playground/blob/master/docs/screenshots/SwtichDemo.png" height=500 />
 </p>
 
 
