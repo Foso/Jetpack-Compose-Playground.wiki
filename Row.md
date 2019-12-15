@@ -17,8 +17,8 @@ fun RowDemo() {
 @Composable
 fun RowExample() {
     Row {
-        Text(text = " Hello World!", style = +themeTextStyle { body1 })
-        Text(text = " Hello World!2", style = +themeTextStyle { body1 })
+        Text(text = " Hello World!")
+        Text(text = " Hello World!2")
     }
 }
 ```
