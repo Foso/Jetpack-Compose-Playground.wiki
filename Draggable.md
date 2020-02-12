@@ -6,22 +6,25 @@
 @Composable
 fun DraggableDemo(){
 
-    val max = 300.dp
+   val max = 300.dp
     val min = 0.dp
-    val (minPx, maxPx) = withDensity(+ambientDensity()) {
+    val (minPx, maxPx) = withDensity(ambientDensity()) {
         min.toPx().value to max.toPx().value
     }
-    Draggable(DragDirection.Horizontal, minPx, maxPx) { dragValue ->
+
+    val position = animatedDragValue(0f, minPx, maxPx)
+
+    Draggable(DragDirection.Horizontal,position,{ position.animatedFloat.snapTo(it) }) {
         // dragValue is the current value in progress of dragging
-        val draggedDp = withDensity(+ambientDensity()) {
-            dragValue.toDp()
+        val draggedDp = withDensity(ambientDensity()) {
+            position.value.toDp()
         }
 
        Column {
            Padding(left = draggedDp){
                Text("Drag me ")
            }
-           Text("Dragvalue: "+dragValue.dp)
+           Text("Dragvalue: "+position.value.dp)
        }
     }
 }
