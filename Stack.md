@@ -1,3 +1,4 @@
+> :information_source: This the api of version dev03. Newer versions may have a different one
 # Stack
 <p align="left">
   <img src ="https://github.com/Foso/Jetpack-Compose-Playground/blob/master/docs/screenshots/StackExample.png" height=500 />
