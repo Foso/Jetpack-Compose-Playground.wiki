@@ -1,23 +1,3 @@
-<p align="left">
-  <img src ="https://github.com/Foso/Jetpack-Compose-Playground/blob/master/docs/screenshots/ColumnExample.png" height=500 />
-</p>
+I moved the wiki to a Github Page https://foso.github.io/compose
 
-```kotlin
-@Composable
-        /**
-         * @see wiki [https://github.com/Foso/Jetpack-Compose-Playground/wiki/Column]
-         */
-fun ColumnDemo() {
-        MaterialTheme {
-            ColumnExample()
-        }
-}
-
-@Composable
-fun ColumnExample() {
-    Column {
-        Text(text = " Hello World!")
-        Text(text = " Hello World!2")
-    }
-}
-```
+See https://foso.github.io/Jetpack-Compose-Playground/layout/column/
