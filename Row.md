@@ -1,24 +1,3 @@
 # Row
-<p align="left">
-  <img src ="https://github.com/Foso/Jetpack-Compose-Playground/blob/master/docs/screenshots/RowExample.png" height=500 />
-</p>
-
-```kotlin
-@Composable
-        /**
-         * @see wiki [https://github.com/Foso/Jetpack-Compose-Playground/wiki/Row]
-         */
-fun RowDemo() {
-        MaterialTheme {
-            RowExample()
-        }
-}
-
-@Composable
-fun RowExample() {
-    Row {
-        Text(text = " Hello World!")
-        Text(text = " Hello World!2")
-    }
-}
-```
+I moved the wiki to a Github Page https://foso.github.io/compose
+https://foso.github.io/Jetpack-Compose-Playground/layout/row/
