@@ -1,3 +1,5 @@
+# I moved the wiki to a Github Page https://foso.github.io/Jetpack-Compose-Playground/layout/stack/
+
 > :information_source: This the api of version dev03. Newer versions may have a different one
 # Stack
 <p align="left">
