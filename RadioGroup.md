@@ -1,5 +1,6 @@
+# I moved the wiki to a Github Page https://foso.github.io/Jetpack-Compose-Playground/material/radiogroup/
 <p align="left">
-  <img src ="https://github.com/Foso/Jetpack-Compose-Playground/blob/master/docs/screenshots/RadioGroupExample.png" height=500 />
+  <img src ="https://raw.githubusercontent.com/Foso/Jetpack-Compose-Playground/master/docs/images/material/radiogroup/RadioGroupExample.png" height=500 />
 </p>
 
 ```kotlin
